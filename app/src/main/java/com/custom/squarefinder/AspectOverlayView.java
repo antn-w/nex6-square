@@ -2,7 +2,6 @@ package com.custom.squarefinder;
 
 import android.content.Context;
 import android.graphics.Canvas;
-import android.graphics.Color;
 import android.graphics.Paint;
 import android.view.View;
 
@@ -11,7 +10,8 @@ public class AspectOverlayView extends View {
 
     public AspectOverlayView(Context context) {
         super(context);
-        paint.setColor(Color.BLACK);
+        setBackgroundDrawable(null);
+        paint.setColor(0xFF000000);
         paint.setStyle(Paint.Style.FILL);
     }
 

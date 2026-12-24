@@ -26,12 +26,13 @@ public class MainActivity extends BaseActivity implements SurfaceHolder.Callback
         getWindow().setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
 
         FrameLayout root = new FrameLayout(this);
-        root.setBackgroundColor(Color.TRANSPARENT);
+        root.setBackgroundDrawable(null);
 
         SurfaceView surfaceView = new SurfaceView(this);
         surfaceView.setZOrderOnTop(false);
         surfaceView.setZOrderMediaOverlay(false);
         surfaceHolder = surfaceView.getHolder();
+        surfaceHolder.setFormat(PixelFormat.TRANSPARENT);
         surfaceHolder.setType(SurfaceHolder.SURFACE_TYPE_PUSH_BUFFERS);
         root.addView(surfaceView, new FrameLayout.LayoutParams(
                 FrameLayout.LayoutParams.MATCH_PARENT,
